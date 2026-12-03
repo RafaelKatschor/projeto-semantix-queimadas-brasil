@@ -1,0 +1,549 @@
+ano,mes_num,mes,estado,bioma,focos_incendio
+2023,1,01 - Janeiro,Acre,Amazônia,8
+2023,1,01 - Janeiro,Alagoas,Caatinga,8
+2023,1,01 - Janeiro,Alagoas,Mata Atlântica,14
+2023,1,01 - Janeiro,Amapá,Amazônia,8
+2023,1,01 - Janeiro,Amazonas,Amazônia,68
+2023,1,01 - Janeiro,Bahia,Caatinga,48
+2023,1,01 - Janeiro,Bahia,Cerrado,78
+2023,1,01 - Janeiro,Bahia,Mata Atlântica,41
+2023,1,01 - Janeiro,Ceará,Caatinga,208
+2023,1,01 - Janeiro,Distrito Federal,Cerrado,1
+2023,1,01 - Janeiro,Espírito Santo,Mata Atlântica,4
+2023,1,01 - Janeiro,Goiás,Cerrado,11
+2023,1,01 - Janeiro,Goiás,Mata Atlântica,1
+2023,1,01 - Janeiro,Maranhão,Amazônia,105
+2023,1,01 - Janeiro,Maranhão,Caatinga,7
+2023,1,01 - Janeiro,Maranhão,Cerrado,186
+2023,1,01 - Janeiro,Mato Grosso,Amazônia,163
+2023,1,01 - Janeiro,Mato Grosso,Cerrado,67
+2023,1,01 - Janeiro,Mato Grosso,Pantanal,10
+2023,1,01 - Janeiro,Mato Grosso Do Sul,Cerrado,64
+2023,1,01 - Janeiro,Mato Grosso Do Sul,Mata Atlântica,28
+2023,1,01 - Janeiro,Mato Grosso Do Sul,Pantanal,11
+2023,1,01 - Janeiro,Minas Gerais,Caatinga,4
+2023,1,01 - Janeiro,Minas Gerais,Cerrado,27
+2023,1,01 - Janeiro,Minas Gerais,Mata Atlântica,24
+2023,1,01 - Janeiro,Paraná,Cerrado,1
+2023,1,01 - Janeiro,Paraná,Mata Atlântica,50
+2023,1,01 - Janeiro,Paraíba,Caatinga,62
+2023,1,01 - Janeiro,Paraíba,Mata Atlântica,8
+2023,1,01 - Janeiro,Pará,Amazônia,330
+2023,1,01 - Janeiro,Pernambuco,Caatinga,77
+2023,1,01 - Janeiro,Pernambuco,Mata Atlântica,32
+2023,1,01 - Janeiro,Piauí,Caatinga,33
+2023,1,01 - Janeiro,Piauí,Cerrado,63
+2023,1,01 - Janeiro,Rio De Janeiro,Mata Atlântica,6
+2023,1,01 - Janeiro,Rio Grande Do Norte,Caatinga,36
+2023,1,01 - Janeiro,Rio Grande Do Norte,Mata Atlântica,3
+2023,1,01 - Janeiro,Rio Grande Do Sul,Mata Atlântica,19
+2023,1,01 - Janeiro,Rio Grande Do Sul,Pampa,45
+2023,1,01 - Janeiro,Rondônia,Amazônia,42
+2023,1,01 - Janeiro,Roraima,Amazônia,324
+2023,1,01 - Janeiro,Santa Catarina,Mata Atlântica,35
+2023,1,01 - Janeiro,Sergipe,Caatinga,6
+2023,1,01 - Janeiro,Sergipe,Mata Atlântica,7
+2023,1,01 - Janeiro,São Paulo,Cerrado,36
+2023,1,01 - Janeiro,São Paulo,Mata Atlântica,26
+2023,1,01 - Janeiro,Tocantins,Amazônia,8
+2023,1,01 - Janeiro,Tocantins,Cerrado,51
+2023,2,02 - Fevereiro,Acre,Amazônia,1
+2023,2,02 - Fevereiro,Alagoas,Caatinga,4
+2023,2,02 - Fevereiro,Alagoas,Mata Atlântica,11
+2023,2,02 - Fevereiro,Amazonas,Amazônia,31
+2023,2,02 - Fevereiro,Bahia,Caatinga,51
+2023,2,02 - Fevereiro,Bahia,Cerrado,109
+2023,2,02 - Fevereiro,Bahia,Mata Atlântica,62
+2023,2,02 - Fevereiro,Ceará,Caatinga,36
+2023,2,02 - Fevereiro,Distrito Federal,Cerrado,2
+2023,2,02 - Fevereiro,Espírito Santo,Mata Atlântica,15
+2023,2,02 - Fevereiro,Goiás,Cerrado,86
+2023,2,02 - Fevereiro,Goiás,Mata Atlântica,2
+2023,2,02 - Fevereiro,Maranhão,Amazônia,8
+2023,2,02 - Fevereiro,Maranhão,Caatinga,4
+2023,2,02 - Fevereiro,Maranhão,Cerrado,123
+2023,2,02 - Fevereiro,Mato Grosso,Amazônia,394
+2023,2,02 - Fevereiro,Mato Grosso,Cerrado,116
+2023,2,02 - Fevereiro,Mato Grosso,Pantanal,5
+2023,2,02 - Fevereiro,Mato Grosso Do Sul,Cerrado,47
+2023,2,02 - Fevereiro,Mato Grosso Do Sul,Mata Atlântica,20
+2023,2,02 - Fevereiro,Mato Grosso Do Sul,Pantanal,4
+2023,2,02 - Fevereiro,Minas Gerais,Caatinga,3
+2023,2,02 - Fevereiro,Minas Gerais,Cerrado,109
+2023,2,02 - Fevereiro,Minas Gerais,Mata Atlântica,50
+2023,2,02 - Fevereiro,Paraná,Cerrado,1
+2023,2,02 - Fevereiro,Paraná,Mata Atlântica,24
+2023,2,02 - Fevereiro,Paraíba,Caatinga,21
+2023,2,02 - Fevereiro,Paraíba,Mata Atlântica,3
+2023,2,02 - Fevereiro,Pará,Amazônia,94
+2023,2,02 - Fevereiro,Pernambuco,Caatinga,33
+2023,2,02 - Fevereiro,Pernambuco,Mata Atlântica,3
+2023,2,02 - Fevereiro,Piauí,Caatinga,7
+2023,2,02 - Fevereiro,Piauí,Cerrado,45
+2023,2,02 - Fevereiro,Rio De Janeiro,Mata Atlântica,10
+2023,2,02 - Fevereiro,Rio Grande Do Norte,Caatinga,19
+2023,2,02 - Fevereiro,Rio Grande Do Sul,Mata Atlântica,17
+2023,2,02 - Fevereiro,Rio Grande Do Sul,Pampa,77
+2023,2,02 - Fevereiro,Rondônia,Amazônia,28
+2023,2,02 - Fevereiro,Roraima,Amazônia,168
+2023,2,02 - Fevereiro,Santa Catarina,Mata Atlântica,35
+2023,2,02 - Fevereiro,Sergipe,Caatinga,7
+2023,2,02 - Fevereiro,Sergipe,Mata Atlântica,10
+2023,2,02 - Fevereiro,São Paulo,Cerrado,27
+2023,2,02 - Fevereiro,São Paulo,Mata Atlântica,9
+2023,2,02 - Fevereiro,Tocantins,Amazônia,10
+2023,2,02 - Fevereiro,Tocantins,Cerrado,94
+2023,3,03 - Março,Alagoas,Caatinga,9
+2023,3,03 - Março,Alagoas,Mata Atlântica,17
+2023,3,03 - Março,Amapá,Amazônia,1
+2023,3,03 - Março,Amazonas,Amazônia,28
+2023,3,03 - Março,Bahia,Caatinga,63
+2023,3,03 - Março,Bahia,Cerrado,63
+2023,3,03 - Março,Bahia,Mata Atlântica,80
+2023,3,03 - Março,Ceará,Caatinga,18
+2023,3,03 - Março,Espírito Santo,Mata Atlântica,22
+2023,3,03 - Março,Goiás,Cerrado,97
+2023,3,03 - Março,Goiás,Mata Atlântica,7
+2023,3,03 - Março,Maranhão,Amazônia,11
+2023,3,03 - Março,Maranhão,Caatinga,2
+2023,3,03 - Março,Maranhão,Cerrado,93
+2023,3,03 - Março,Mato Grosso,Amazônia,340
+2023,3,03 - Março,Mato Grosso,Cerrado,225
+2023,3,03 - Março,Mato Grosso,Pantanal,11
+2023,3,03 - Março,Mato Grosso Do Sul,Cerrado,88
+2023,3,03 - Março,Mato Grosso Do Sul,Mata Atlântica,29
+2023,3,03 - Março,Mato Grosso Do Sul,Pantanal,1
+2023,3,03 - Março,Minas Gerais,Caatinga,2
+2023,3,03 - Março,Minas Gerais,Cerrado,97
+2023,3,03 - Março,Minas Gerais,Mata Atlântica,87
+2023,3,03 - Março,Paraná,Mata Atlântica,75
+2023,3,03 - Março,Paraíba,Caatinga,5
+2023,3,03 - Março,Paraíba,Mata Atlântica,2
+2023,3,03 - Março,Pará,Amazônia,94
+2023,3,03 - Março,Pernambuco,Caatinga,20
+2023,3,03 - Março,Pernambuco,Mata Atlântica,11
+2023,3,03 - Março,Piauí,Caatinga,12
+2023,3,03 - Março,Piauí,Cerrado,51
+2023,3,03 - Março,Rio De Janeiro,Mata Atlântica,10
+2023,3,03 - Março,Rio Grande Do Norte,Caatinga,1
+2023,3,03 - Março,Rio Grande Do Sul,Mata Atlântica,39
+2023,3,03 - Março,Rio Grande Do Sul,Pampa,68
+2023,3,03 - Março,Rondônia,Amazônia,38
+2023,3,03 - Março,Roraima,Amazônia,505
+2023,3,03 - Março,Santa Catarina,Mata Atlântica,58
+2023,3,03 - Março,Sergipe,Caatinga,6
+2023,3,03 - Março,Sergipe,Mata Atlântica,13
+2023,3,03 - Março,São Paulo,Cerrado,56
+2023,3,03 - Março,São Paulo,Mata Atlântica,53
+2023,3,03 - Março,Tocantins,Amazônia,2
+2023,3,03 - Março,Tocantins,Cerrado,75
+2023,4,04 - Abril,Alagoas,Caatinga,15
+2023,4,04 - Abril,Alagoas,Mata Atlântica,14
+2023,4,04 - Abril,Amapá,Amazônia,1
+2023,4,04 - Abril,Amazonas,Amazônia,20
+2023,4,04 - Abril,Bahia,Caatinga,95
+2023,4,04 - Abril,Bahia,Cerrado,112
+2023,4,04 - Abril,Bahia,Mata Atlântica,62
+2023,4,04 - Abril,Ceará,Caatinga,8
+2023,4,04 - Abril,Distrito Federal,Cerrado,2
+2023,4,04 - Abril,Espírito Santo,Mata Atlântica,4
+2023,4,04 - Abril,Goiás,Cerrado,134
+2023,4,04 - Abril,Maranhão,Amazônia,9
+2023,4,04 - Abril,Maranhão,Caatinga,3
+2023,4,04 - Abril,Maranhão,Cerrado,143
+2023,4,04 - Abril,Mato Grosso,Amazônia,434
+2023,4,04 - Abril,Mato Grosso,Cerrado,201
+2023,4,04 - Abril,Mato Grosso,Pantanal,9
+2023,4,04 - Abril,Mato Grosso Do Sul,Cerrado,49
+2023,4,04 - Abril,Mato Grosso Do Sul,Mata Atlântica,9
+2023,4,04 - Abril,Mato Grosso Do Sul,Pantanal,6
+2023,4,04 - Abril,Minas Gerais,Caatinga,2
+2023,4,04 - Abril,Minas Gerais,Cerrado,88
+2023,4,04 - Abril,Minas Gerais,Mata Atlântica,43
+2023,4,04 - Abril,Paraná,Mata Atlântica,56
+2023,4,04 - Abril,Paraíba,Caatinga,9
+2023,4,04 - Abril,Paraíba,Mata Atlântica,4
+2023,4,04 - Abril,Pará,Amazônia,58
+2023,4,04 - Abril,Pernambuco,Caatinga,19
+2023,4,04 - Abril,Pernambuco,Mata Atlântica,8
+2023,4,04 - Abril,Piauí,Caatinga,2
+2023,4,04 - Abril,Piauí,Cerrado,78
+2023,4,04 - Abril,Rio De Janeiro,Mata Atlântica,3
+2023,4,04 - Abril,Rio Grande Do Norte,Caatinga,1
+2023,4,04 - Abril,Rio Grande Do Sul,Mata Atlântica,47
+2023,4,04 - Abril,Rio Grande Do Sul,Pampa,90
+2023,4,04 - Abril,Rondônia,Amazônia,30
+2023,4,04 - Abril,Roraima,Amazônia,212
+2023,4,04 - Abril,Santa Catarina,Mata Atlântica,59
+2023,4,04 - Abril,Sergipe,Caatinga,15
+2023,4,04 - Abril,Sergipe,Mata Atlântica,4
+2023,4,04 - Abril,São Paulo,Cerrado,11
+2023,4,04 - Abril,São Paulo,Mata Atlântica,11
+2023,4,04 - Abril,Tocantins,Amazônia,4
+2023,4,04 - Abril,Tocantins,Cerrado,175
+2023,5,05 - Maio,Acre,Amazônia,8
+2023,5,05 - Maio,Alagoas,Caatinga,1
+2023,5,05 - Maio,Alagoas,Mata Atlântica,3
+2023,5,05 - Maio,Amapá,Amazônia,5
+2023,5,05 - Maio,Amazonas,Amazônia,30
+2023,5,05 - Maio,Bahia,Caatinga,73
+2023,5,05 - Maio,Bahia,Cerrado,360
+2023,5,05 - Maio,Bahia,Mata Atlântica,32
+2023,5,05 - Maio,Ceará,Caatinga,10
+2023,5,05 - Maio,Distrito Federal,Cerrado,10
+2023,5,05 - Maio,Espírito Santo,Mata Atlântica,12
+2023,5,05 - Maio,Goiás,Cerrado,287
+2023,5,05 - Maio,Goiás,Mata Atlântica,5
+2023,5,05 - Maio,Maranhão,Amazônia,22
+2023,5,05 - Maio,Maranhão,Caatinga,11
+2023,5,05 - Maio,Maranhão,Cerrado,445
+2023,5,05 - Maio,Mato Grosso,Amazônia,1299
+2023,5,05 - Maio,Mato Grosso,Cerrado,364
+2023,5,05 - Maio,Mato Grosso,Pantanal,3
+2023,5,05 - Maio,Mato Grosso Do Sul,Cerrado,157
+2023,5,05 - Maio,Mato Grosso Do Sul,Mata Atlântica,18
+2023,5,05 - Maio,Mato Grosso Do Sul,Pantanal,30
+2023,5,05 - Maio,Minas Gerais,Caatinga,4
+2023,5,05 - Maio,Minas Gerais,Cerrado,202
+2023,5,05 - Maio,Minas Gerais,Mata Atlântica,68
+2023,5,05 - Maio,Paraná,Mata Atlântica,186
+2023,5,05 - Maio,Paraíba,Caatinga,2
+2023,5,05 - Maio,Paraíba,Mata Atlântica,1
+2023,5,05 - Maio,Pará,Amazônia,224
+2023,5,05 - Maio,Pernambuco,Caatinga,12
+2023,5,05 - Maio,Pernambuco,Mata Atlântica,2
+2023,5,05 - Maio,Piauí,Caatinga,49
+2023,5,05 - Maio,Piauí,Cerrado,62
+2023,5,05 - Maio,Rio De Janeiro,Mata Atlântica,16
+2023,5,05 - Maio,Rio Grande Do Norte,Caatinga,3
+2023,5,05 - Maio,Rio Grande Do Sul,Mata Atlântica,59
+2023,5,05 - Maio,Rio Grande Do Sul,Pampa,68
+2023,5,05 - Maio,Rondônia,Amazônia,50
+2023,5,05 - Maio,Roraima,Amazônia,49
+2023,5,05 - Maio,Santa Catarina,Mata Atlântica,200
+2023,5,05 - Maio,Sergipe,Caatinga,1
+2023,5,05 - Maio,Sergipe,Mata Atlântica,1
+2023,5,05 - Maio,São Paulo,Cerrado,89
+2023,5,05 - Maio,São Paulo,Mata Atlântica,56
+2023,5,05 - Maio,Tocantins,Amazônia,5
+2023,5,05 - Maio,Tocantins,Cerrado,692
+2023,6,06 - Junho,Acre,Amazônia,31
+2023,6,06 - Junho,Alagoas,Mata Atlântica,1
+2023,6,06 - Junho,Amazonas,Amazônia,213
+2023,6,06 - Junho,Bahia,Caatinga,59
+2023,6,06 - Junho,Bahia,Cerrado,339
+2023,6,06 - Junho,Bahia,Mata Atlântica,35
+2023,6,06 - Junho,Ceará,Caatinga,15
+2023,6,06 - Junho,Distrito Federal,Cerrado,11
+2023,6,06 - Junho,Espírito Santo,Mata Atlântica,30
+2023,6,06 - Junho,Goiás,Cerrado,342
+2023,6,06 - Junho,Goiás,Mata Atlântica,1
+2023,6,06 - Junho,Maranhão,Amazônia,94
+2023,6,06 - Junho,Maranhão,Caatinga,21
+2023,6,06 - Junho,Maranhão,Cerrado,1223
+2023,6,06 - Junho,Mato Grosso,Amazônia,1939
+2023,6,06 - Junho,Mato Grosso,Cerrado,490
+2023,6,06 - Junho,Mato Grosso,Pantanal,18
+2023,6,06 - Junho,Mato Grosso Do Sul,Cerrado,178
+2023,6,06 - Junho,Mato Grosso Do Sul,Mata Atlântica,33
+2023,6,06 - Junho,Mato Grosso Do Sul,Pantanal,59
+2023,6,06 - Junho,Minas Gerais,Caatinga,12
+2023,6,06 - Junho,Minas Gerais,Cerrado,269
+2023,6,06 - Junho,Minas Gerais,Mata Atlântica,103
+2023,6,06 - Junho,Paraná,Mata Atlântica,185
+2023,6,06 - Junho,Paraíba,Caatinga,5
+2023,6,06 - Junho,Pará,Amazônia,682
+2023,6,06 - Junho,Pernambuco,Caatinga,6
+2023,6,06 - Junho,Piauí,Caatinga,122
+2023,6,06 - Junho,Piauí,Cerrado,310
+2023,6,06 - Junho,Rio De Janeiro,Mata Atlântica,34
+2023,6,06 - Junho,Rio Grande Do Norte,Caatinga,6
+2023,6,06 - Junho,Rio Grande Do Sul,Mata Atlântica,26
+2023,6,06 - Junho,Rio Grande Do Sul,Pampa,54
+2023,6,06 - Junho,Rondônia,Amazônia,88
+2023,6,06 - Junho,Roraima,Amazônia,3
+2023,6,06 - Junho,Santa Catarina,Mata Atlântica,149
+2023,6,06 - Junho,São Paulo,Cerrado,58
+2023,6,06 - Junho,São Paulo,Mata Atlântica,76
+2023,6,06 - Junho,Tocantins,Amazônia,25
+2023,6,06 - Junho,Tocantins,Cerrado,1252
+2023,7,07 - Julho,Acre,Amazônia,212
+2023,7,07 - Julho,Alagoas,Caatinga,1
+2023,7,07 - Julho,Alagoas,Mata Atlântica,5
+2023,7,07 - Julho,Amapá,Amazônia,15
+2023,7,07 - Julho,Amazonas,Amazônia,1947
+2023,7,07 - Julho,Bahia,Caatinga,135
+2023,7,07 - Julho,Bahia,Cerrado,471
+2023,7,07 - Julho,Bahia,Mata Atlântica,95
+2023,7,07 - Julho,Ceará,Caatinga,73
+2023,7,07 - Julho,Distrito Federal,Cerrado,21
+2023,7,07 - Julho,Espírito Santo,Mata Atlântica,62
+2023,7,07 - Julho,Goiás,Cerrado,358
+2023,7,07 - Julho,Goiás,Mata Atlântica,8
+2023,7,07 - Julho,Maranhão,Amazônia,133
+2023,7,07 - Julho,Maranhão,Caatinga,23
+2023,7,07 - Julho,Maranhão,Cerrado,2249
+2023,7,07 - Julho,Mato Grosso,Amazônia,932
+2023,7,07 - Julho,Mato Grosso,Cerrado,519
+2023,7,07 - Julho,Mato Grosso,Pantanal,2
+2023,7,07 - Julho,Mato Grosso Do Sul,Cerrado,164
+2023,7,07 - Julho,Mato Grosso Do Sul,Mata Atlântica,19
+2023,7,07 - Julho,Mato Grosso Do Sul,Pantanal,124
+2023,7,07 - Julho,Minas Gerais,Caatinga,5
+2023,7,07 - Julho,Minas Gerais,Cerrado,378
+2023,7,07 - Julho,Minas Gerais,Mata Atlântica,167
+2023,7,07 - Julho,Paraná,Cerrado,1
+2023,7,07 - Julho,Paraná,Mata Atlântica,120
+2023,7,07 - Julho,Paraíba,Caatinga,13
+2023,7,07 - Julho,Paraíba,Mata Atlântica,4
+2023,7,07 - Julho,Pará,Amazônia,2027
+2023,7,07 - Julho,Pernambuco,Caatinga,35
+2023,7,07 - Julho,Piauí,Caatinga,244
+2023,7,07 - Julho,Piauí,Cerrado,730
+2023,7,07 - Julho,Rio De Janeiro,Mata Atlântica,97
+2023,7,07 - Julho,Rio Grande Do Norte,Caatinga,10
+2023,7,07 - Julho,Rio Grande Do Sul,Mata Atlântica,173
+2023,7,07 - Julho,Rio Grande Do Sul,Pampa,48
+2023,7,07 - Julho,Rondônia,Amazônia,460
+2023,7,07 - Julho,Roraima,Amazônia,12
+2023,7,07 - Julho,Santa Catarina,Mata Atlântica,114
+2023,7,07 - Julho,Sergipe,Caatinga,1
+2023,7,07 - Julho,São Paulo,Cerrado,77
+2023,7,07 - Julho,São Paulo,Mata Atlântica,176
+2023,7,07 - Julho,Tocantins,Amazônia,34
+2023,7,07 - Julho,Tocantins,Cerrado,1491
+2023,8,08 - Agosto,Acre,Amazônia,1388
+2023,8,08 - Agosto,Alagoas,Mata Atlântica,8
+2023,8,08 - Agosto,Amapá,Amazônia,69
+2023,8,08 - Agosto,Amazonas,Amazônia,5474
+2023,8,08 - Agosto,Bahia,Caatinga,289
+2023,8,08 - Agosto,Bahia,Cerrado,253
+2023,8,08 - Agosto,Bahia,Mata Atlântica,152
+2023,8,08 - Agosto,Ceará,Caatinga,179
+2023,8,08 - Agosto,Distrito Federal,Cerrado,21
+2023,8,08 - Agosto,Espírito Santo,Mata Atlântica,30
+2023,8,08 - Agosto,Goiás,Cerrado,474
+2023,8,08 - Agosto,Goiás,Mata Atlântica,14
+2023,8,08 - Agosto,Maranhão,Amazônia,288
+2023,8,08 - Agosto,Maranhão,Caatinga,29
+2023,8,08 - Agosto,Maranhão,Cerrado,2114
+2023,8,08 - Agosto,Mato Grosso,Amazônia,1608
+2023,8,08 - Agosto,Mato Grosso,Cerrado,979
+2023,8,08 - Agosto,Mato Grosso,Pantanal,39
+2023,8,08 - Agosto,Mato Grosso Do Sul,Cerrado,129
+2023,8,08 - Agosto,Mato Grosso Do Sul,Mata Atlântica,39
+2023,8,08 - Agosto,Mato Grosso Do Sul,Pantanal,71
+2023,8,08 - Agosto,Minas Gerais,Caatinga,21
+2023,8,08 - Agosto,Minas Gerais,Cerrado,646
+2023,8,08 - Agosto,Minas Gerais,Mata Atlântica,362
+2023,8,08 - Agosto,Paraná,Cerrado,6
+2023,8,08 - Agosto,Paraná,Mata Atlântica,383
+2023,8,08 - Agosto,Paraíba,Caatinga,27
+2023,8,08 - Agosto,Paraíba,Mata Atlântica,4
+2023,8,08 - Agosto,Pará,Amazônia,6725
+2023,8,08 - Agosto,Pernambuco,Caatinga,50
+2023,8,08 - Agosto,Pernambuco,Mata Atlântica,3
+2023,8,08 - Agosto,Piauí,Caatinga,469
+2023,8,08 - Agosto,Piauí,Cerrado,1028
+2023,8,08 - Agosto,Rio De Janeiro,Mata Atlântica,95
+2023,8,08 - Agosto,Rio Grande Do Norte,Caatinga,16
+2023,8,08 - Agosto,Rio Grande Do Norte,Mata Atlântica,3
+2023,8,08 - Agosto,Rio Grande Do Sul,Mata Atlântica,635
+2023,8,08 - Agosto,Rio Grande Do Sul,Pampa,177
+2023,8,08 - Agosto,Rondônia,Amazônia,1714
+2023,8,08 - Agosto,Rondônia,Cerrado,1
+2023,8,08 - Agosto,Roraima,Amazônia,78
+2023,8,08 - Agosto,Santa Catarina,Mata Atlântica,473
+2023,8,08 - Agosto,São Paulo,Cerrado,87
+2023,8,08 - Agosto,São Paulo,Mata Atlântica,265
+2023,8,08 - Agosto,Tocantins,Amazônia,29
+2023,8,08 - Agosto,Tocantins,Cerrado,1112
+2023,9,09 - Setembro,Acre,Amazônia,3075
+2023,9,09 - Setembro,Alagoas,Caatinga,1
+2023,9,09 - Setembro,Alagoas,Mata Atlântica,9
+2023,9,09 - Setembro,Amapá,Amazônia,434
+2023,9,09 - Setembro,Amazonas,Amazônia,6991
+2023,9,09 - Setembro,Bahia,Caatinga,1718
+2023,9,09 - Setembro,Bahia,Cerrado,1182
+2023,9,09 - Setembro,Bahia,Mata Atlântica,398
+2023,9,09 - Setembro,Ceará,Caatinga,636
+2023,9,09 - Setembro,Distrito Federal,Cerrado,18
+2023,9,09 - Setembro,Espírito Santo,Mata Atlântica,54
+2023,9,09 - Setembro,Goiás,Cerrado,636
+2023,9,09 - Setembro,Goiás,Mata Atlântica,15
+2023,9,09 - Setembro,Maranhão,Amazônia,638
+2023,9,09 - Setembro,Maranhão,Caatinga,66
+2023,9,09 - Setembro,Maranhão,Cerrado,4015
+2023,9,09 - Setembro,Mato Grosso,Amazônia,2896
+2023,9,09 - Setembro,Mato Grosso,Cerrado,1069
+2023,9,09 - Setembro,Mato Grosso,Pantanal,254
+2023,9,09 - Setembro,Mato Grosso Do Sul,Cerrado,202
+2023,9,09 - Setembro,Mato Grosso Do Sul,Mata Atlântica,18
+2023,9,09 - Setembro,Mato Grosso Do Sul,Pantanal,119
+2023,9,09 - Setembro,Minas Gerais,Caatinga,85
+2023,9,09 - Setembro,Minas Gerais,Cerrado,953
+2023,9,09 - Setembro,Minas Gerais,Mata Atlântica,757
+2023,9,09 - Setembro,Paraná,Cerrado,4
+2023,9,09 - Setembro,Paraná,Mata Atlântica,162
+2023,9,09 - Setembro,Paraíba,Caatinga,103
+2023,9,09 - Setembro,Paraíba,Mata Atlântica,4
+2023,9,09 - Setembro,Pará,Amazônia,9507
+2023,9,09 - Setembro,Pernambuco,Caatinga,334
+2023,9,09 - Setembro,Pernambuco,Mata Atlântica,5
+2023,9,09 - Setembro,Piauí,Caatinga,1546
+2023,9,09 - Setembro,Piauí,Cerrado,2395
+2023,9,09 - Setembro,Rio De Janeiro,Mata Atlântica,106
+2023,9,09 - Setembro,Rio Grande Do Norte,Caatinga,62
+2023,9,09 - Setembro,Rio Grande Do Norte,Mata Atlântica,3
+2023,9,09 - Setembro,Rio Grande Do Sul,Mata Atlântica,24
+2023,9,09 - Setembro,Rio Grande Do Sul,Pampa,10
+2023,9,09 - Setembro,Rondônia,Amazônia,2650
+2023,9,09 - Setembro,Rondônia,Cerrado,1
+2023,9,09 - Setembro,Roraima,Amazônia,194
+2023,9,09 - Setembro,Santa Catarina,Mata Atlântica,89
+2023,9,09 - Setembro,Sergipe,Caatinga,1
+2023,9,09 - Setembro,Sergipe,Mata Atlântica,3
+2023,9,09 - Setembro,São Paulo,Cerrado,141
+2023,9,09 - Setembro,São Paulo,Mata Atlântica,234
+2023,9,09 - Setembro,Tocantins,Amazônia,67
+2023,9,09 - Setembro,Tocantins,Cerrado,2614
+2023,10,10 - Outubro,Acre,Amazônia,1675
+2023,10,10 - Outubro,Alagoas,Caatinga,2
+2023,10,10 - Outubro,Alagoas,Mata Atlântica,28
+2023,10,10 - Outubro,Amapá,Amazônia,1063
+2023,10,10 - Outubro,Amazonas,Amazônia,3858
+2023,10,10 - Outubro,Bahia,Caatinga,1502
+2023,10,10 - Outubro,Bahia,Cerrado,1320
+2023,10,10 - Outubro,Bahia,Mata Atlântica,457
+2023,10,10 - Outubro,Ceará,Caatinga,1969
+2023,10,10 - Outubro,Espírito Santo,Mata Atlântica,59
+2023,10,10 - Outubro,Goiás,Cerrado,362
+2023,10,10 - Outubro,Goiás,Mata Atlântica,7
+2023,10,10 - Outubro,Maranhão,Amazônia,1282
+2023,10,10 - Outubro,Maranhão,Caatinga,82
+2023,10,10 - Outubro,Maranhão,Cerrado,2919
+2023,10,10 - Outubro,Mato Grosso,Amazônia,1169
+2023,10,10 - Outubro,Mato Grosso,Cerrado,440
+2023,10,10 - Outubro,Mato Grosso,Pantanal,845
+2023,10,10 - Outubro,Mato Grosso Do Sul,Cerrado,164
+2023,10,10 - Outubro,Mato Grosso Do Sul,Mata Atlântica,19
+2023,10,10 - Outubro,Mato Grosso Do Sul,Pantanal,312
+2023,10,10 - Outubro,Minas Gerais,Caatinga,48
+2023,10,10 - Outubro,Minas Gerais,Cerrado,483
+2023,10,10 - Outubro,Minas Gerais,Mata Atlântica,388
+2023,10,10 - Outubro,Paraná,Mata Atlântica,34
+2023,10,10 - Outubro,Paraíba,Caatinga,217
+2023,10,10 - Outubro,Paraíba,Mata Atlântica,7
+2023,10,10 - Outubro,Pará,Amazônia,11378
+2023,10,10 - Outubro,Pernambuco,Caatinga,565
+2023,10,10 - Outubro,Pernambuco,Mata Atlântica,21
+2023,10,10 - Outubro,Piauí,Caatinga,2372
+2023,10,10 - Outubro,Piauí,Cerrado,1610
+2023,10,10 - Outubro,Rio De Janeiro,Mata Atlântica,7
+2023,10,10 - Outubro,Rio Grande Do Norte,Caatinga,172
+2023,10,10 - Outubro,Rio Grande Do Norte,Mata Atlântica,8
+2023,10,10 - Outubro,Rio Grande Do Sul,Mata Atlântica,20
+2023,10,10 - Outubro,Rio Grande Do Sul,Pampa,41
+2023,10,10 - Outubro,Rondônia,Amazônia,1140
+2023,10,10 - Outubro,Roraima,Amazônia,409
+2023,10,10 - Outubro,Santa Catarina,Mata Atlântica,21
+2023,10,10 - Outubro,Sergipe,Caatinga,10
+2023,10,10 - Outubro,Sergipe,Mata Atlântica,9
+2023,10,10 - Outubro,São Paulo,Cerrado,20
+2023,10,10 - Outubro,São Paulo,Mata Atlântica,38
+2023,10,10 - Outubro,Tocantins,Amazônia,87
+2023,10,10 - Outubro,Tocantins,Cerrado,1053
+2023,11,11 - Novembro,Acre,Amazônia,160
+2023,11,11 - Novembro,Alagoas,Caatinga,6
+2023,11,11 - Novembro,Alagoas,Mata Atlântica,32
+2023,11,11 - Novembro,Amapá,Amazônia,891
+2023,11,11 - Novembro,Amazonas,Amazônia,799
+2023,11,11 - Novembro,Bahia,Caatinga,463
+2023,11,11 - Novembro,Bahia,Cerrado,277
+2023,11,11 - Novembro,Bahia,Mata Atlântica,556
+2023,11,11 - Novembro,Ceará,Caatinga,1830
+2023,11,11 - Novembro,Distrito Federal,Cerrado,3
+2023,11,11 - Novembro,Espírito Santo,Mata Atlântica,183
+2023,11,11 - Novembro,Goiás,Cerrado,177
+2023,11,11 - Novembro,Goiás,Mata Atlântica,4
+2023,11,11 - Novembro,Maranhão,Amazônia,1531
+2023,11,11 - Novembro,Maranhão,Caatinga,18
+2023,11,11 - Novembro,Maranhão,Cerrado,1344
+2023,11,11 - Novembro,Mato Grosso,Amazônia,853
+2023,11,11 - Novembro,Mato Grosso,Cerrado,272
+2023,11,11 - Novembro,Mato Grosso,Pantanal,2580
+2023,11,11 - Novembro,Mato Grosso Do Sul,Cerrado,250
+2023,11,11 - Novembro,Mato Grosso Do Sul,Mata Atlântica,11
+2023,11,11 - Novembro,Mato Grosso Do Sul,Pantanal,1554
+2023,11,11 - Novembro,Minas Gerais,Caatinga,21
+2023,11,11 - Novembro,Minas Gerais,Cerrado,222
+2023,11,11 - Novembro,Minas Gerais,Mata Atlântica,399
+2023,11,11 - Novembro,Paraná,Mata Atlântica,72
+2023,11,11 - Novembro,Paraíba,Caatinga,266
+2023,11,11 - Novembro,Paraíba,Mata Atlântica,15
+2023,11,11 - Novembro,Pará,Amazônia,8188
+2023,11,11 - Novembro,Pernambuco,Caatinga,322
+2023,11,11 - Novembro,Pernambuco,Mata Atlântica,58
+2023,11,11 - Novembro,Piauí,Caatinga,905
+2023,11,11 - Novembro,Piauí,Cerrado,251
+2023,11,11 - Novembro,Rio De Janeiro,Mata Atlântica,23
+2023,11,11 - Novembro,Rio Grande Do Norte,Caatinga,143
+2023,11,11 - Novembro,Rio Grande Do Norte,Mata Atlântica,6
+2023,11,11 - Novembro,Rio Grande Do Sul,Mata Atlântica,35
+2023,11,11 - Novembro,Rio Grande Do Sul,Pampa,22
+2023,11,11 - Novembro,Rondônia,Amazônia,996
+2023,11,11 - Novembro,Roraima,Amazônia,468
+2023,11,11 - Novembro,Santa Catarina,Mata Atlântica,61
+2023,11,11 - Novembro,Sergipe,Caatinga,9
+2023,11,11 - Novembro,Sergipe,Mata Atlântica,16
+2023,11,11 - Novembro,São Paulo,Cerrado,25
+2023,11,11 - Novembro,São Paulo,Mata Atlântica,29
+2023,11,11 - Novembro,Tocantins,Amazônia,57
+2023,11,11 - Novembro,Tocantins,Cerrado,421
+2023,12,12 - Dezembro,Acre,Amazônia,4
+2023,12,12 - Dezembro,Alagoas,Caatinga,13
+2023,12,12 - Dezembro,Alagoas,Mata Atlântica,25
+2023,12,12 - Dezembro,Amapá,Amazônia,65
+2023,12,12 - Dezembro,Amazonas,Amazônia,145
+2023,12,12 - Dezembro,Bahia,Caatinga,249
+2023,12,12 - Dezembro,Bahia,Cerrado,251
+2023,12,12 - Dezembro,Bahia,Mata Atlântica,388
+2023,12,12 - Dezembro,Ceará,Caatinga,1826
+2023,12,12 - Dezembro,Espírito Santo,Mata Atlântica,71
+2023,12,12 - Dezembro,Goiás,Cerrado,129
+2023,12,12 - Dezembro,Goiás,Mata Atlântica,3
+2023,12,12 - Dezembro,Maranhão,Amazônia,888
+2023,12,12 - Dezembro,Maranhão,Caatinga,50
+2023,12,12 - Dezembro,Maranhão,Cerrado,934
+2023,12,12 - Dezembro,Mato Grosso,Amazônia,741
+2023,12,12 - Dezembro,Mato Grosso,Cerrado,260
+2023,12,12 - Dezembro,Mato Grosso,Pantanal,177
+2023,12,12 - Dezembro,Mato Grosso Do Sul,Cerrado,128
+2023,12,12 - Dezembro,Mato Grosso Do Sul,Mata Atlântica,39
+2023,12,12 - Dezembro,Mato Grosso Do Sul,Pantanal,336
+2023,12,12 - Dezembro,Minas Gerais,Caatinga,16
+2023,12,12 - Dezembro,Minas Gerais,Cerrado,140
+2023,12,12 - Dezembro,Minas Gerais,Mata Atlântica,217
+2023,12,12 - Dezembro,Paraná,Cerrado,1
+2023,12,12 - Dezembro,Paraná,Mata Atlântica,78
+2023,12,12 - Dezembro,Paraíba,Caatinga,160
+2023,12,12 - Dezembro,Paraíba,Mata Atlântica,9
+2023,12,12 - Dezembro,Pará,Amazônia,2412
+2023,12,12 - Dezembro,Pernambuco,Caatinga,182
+2023,12,12 - Dezembro,Pernambuco,Mata Atlântica,36
+2023,12,12 - Dezembro,Piauí,Caatinga,464
+2023,12,12 - Dezembro,Piauí,Cerrado,109
+2023,12,12 - Dezembro,Rio De Janeiro,Mata Atlântica,7
+2023,12,12 - Dezembro,Rio Grande Do Norte,Caatinga,86
+2023,12,12 - Dezembro,Rio Grande Do Norte,Mata Atlântica,1
+2023,12,12 - Dezembro,Rio Grande Do Sul,Mata Atlântica,14
+2023,12,12 - Dezembro,Rio Grande Do Sul,Pampa,17
+2023,12,12 - Dezembro,Rondônia,Amazônia,179
+2023,12,12 - Dezembro,Roraima,Amazônia,237
+2023,12,12 - Dezembro,Santa Catarina,Mata Atlântica,47
+2023,12,12 - Dezembro,Sergipe,Caatinga,17
+2023,12,12 - Dezembro,Sergipe,Mata Atlântica,15
+2023,12,12 - Dezembro,São Paulo,Cerrado,34
+2023,12,12 - Dezembro,São Paulo,Mata Atlântica,32
+2023,12,12 - Dezembro,Tocantins,Amazônia,30
+2023,12,12 - Dezembro,Tocantins,Cerrado,253
